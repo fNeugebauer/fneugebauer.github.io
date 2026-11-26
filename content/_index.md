@@ -4,7 +4,7 @@ template = 'home.html'
 [extra]
 name = "Fabio Neugebauer"
 id = "fneugebauer"
-bio = "Adventures in Topology"
+bio = "PHD-Student in Topology"
 avatar = "img/avatar.webp"
 
 display_id = true

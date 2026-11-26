@@ -11,10 +11,18 @@ math = "katex"
  1. **Algorithmic Computation of Reidemeister Torsion** bachelors thesis, 17 pages, [PDF](/files/Computation_of_Reidemeister_Torsion.pdf)
  2. **Formal Group Laws and Stable Homotopy Theory over Compactly Metrizable Groups** masters thesis, 76 pages, [PDF](/files/master_thesis_final.pdf)
  3. **Gros Topoi as Partially Lax Limits of Petit Topoi** (joint with Qi Zhu) preprint, 15 pages, [arXiv:2609.35119](https://arxiv.org/abs/2609.35119), [PDF](/files/Gros_Topoi_as_Partially_Lax_Limits_of_Petit_Topoi.pdf)
-
+ 4. **Classifying Equivariant Cohomology Theories via Spectral Algebraic Geometry** (joint with Sil Linskens, Lennart Meier) in preperation, [PDF](/files/Curval_Pals_26_11_26.pdf)
 
 ***
 # Detailed Descriptions 
+4. **Classifying Equivariant Cohomology Theories via Spectral Algebraic Geometry**
+joint with Sil Linskens and Lennart Meier
+
+We introduce the notion of a *curval pal*, which simultaneously generalizes global group laws, $1$-dimensional commutative group schemes and formal groups. We construct a "genuine global sections" functor from oriented spectral curval pals to $E_\infty$-algebras in globally equivariant spectra (equivariant w.r.t. all abelian compact Lie groups). This recovers globally equivariant K-theory and globally equivariant TMF for $1$-dimensional tori and the universal elliptic curve, respectively. 
+
+We show that genuine global sections has a fully faithful left adjoint, thereby embedding (a large class of) global $E_{\infty}$-rings into oriented spectral pals. As an example, this allows us to compute the $E_{\infty}$-endomorphisms of globally equivariant K-theory. We moreover deduce that complex-oriented global $E_{\infty}$-rings are equivalent to oriented spectral global group laws.
+
+[PDF](/files/Curval_Pals_26_11_26.pdf)
 
 3. **Gros Topoi as Partially Lax Limits of Petit Topoi**
 joint with Qi Zhu
