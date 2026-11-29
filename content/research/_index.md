@@ -11,7 +11,7 @@ math = "katex"
  1. **Algorithmic Computation of Reidemeister Torsion** bachelors thesis, 17 pages, [PDF](/files/Computation_of_Reidemeister_Torsion.pdf)
  2. **Formal Group Laws and Stable Homotopy Theory over Compactly Metrizable Groups** masters thesis, 76 pages, [PDF](/files/master_thesis_final.pdf)
  3. **Gros Topoi as Partially Lax Limits of Petit Topoi** (joint with Qi Zhu) preprint, 15 pages, [arXiv:2609.35119](https://arxiv.org/abs/2609.35119), [PDF](/files/Gros_Topoi_as_Partially_Lax_Limits_of_Petit_Topoi.pdf)
- 4. **Classifying Equivariant Cohomology Theories via Spectral Algebraic Geometry** (joint with Sil Linskens, Lennart Meier) in preperation, [PDF](/files/Curval_Pals_26_11_26.pdf)
+ 4. **Classifying Equivariant Cohomology Theories via Spectral Algebraic Geometry** (joint with Sil Linskens, Lennart Meier) in preperation, [PDF](/files/Curval_Pals_29_11_26.pdf)
 
 ***
 # Detailed Descriptions 
